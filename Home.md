@@ -1,6 +1,6 @@
 Welcome to the SaveToMyCloud wiki!
 
-* more the 40 cloud provider supported
+* more then 40 cloud provider supported
 * multi-file uploading
 * uploading progress tracking
 * cancellation upload
