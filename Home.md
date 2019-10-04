@@ -1,4 +1,7 @@
-Welcome to the SaveToMyCloud wiki!
+Save files to you cloud account just in one click
+
+`Download:`
+[https://github.com/jamesheck2019/SaveToMyCloud/releases](https://github.com/jamesheck2019/SaveToMyCloud/releases)
 
 * more then 40 cloud provider supported
 * multi-file uploading
